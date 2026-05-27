@@ -1,4 +1,4 @@
-# Estudo de PHP com Laravel ![Laravel](https://shields.io)
+# Estudo de PHP com Laravel <img align="center" alt="Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg">
 
 ###### Este repositorio tem como objetivo documentar o que será estudado sobre Laravel
 
